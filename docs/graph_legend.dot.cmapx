@@ -1,0 +1,19 @@
+<map id="Легенда" name="Легенда">
+<area shape="rect" id="Node000009" title=" " alt="" coords="321,191,393,218"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="5,98,93,126"/>
+<area shape="poly" id="edge1" title=" " alt="" coords="108,128,323,190,320,195,107,133"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="10,5,88,33"/>
+<area shape="poly" id="edge2" title=" " alt="" coords="50,46,52,98,46,97,48,51"/>
+<area shape="rect" id="node4" title=" " alt="" coords="117,98,224,126"/>
+<area shape="poly" id="edge3" title=" " alt="" coords="212,130,332,189,327,191,210,135"/>
+<area shape="rect" id="node5" title=" " alt="" coords="248,98,340,126"/>
+<area shape="poly" id="edge4" title=" " alt="" coords="313,136,351,191,345,190,311,141"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="365,98,474,126"/>
+<area shape="poly" id="edge5" title=" " alt="" coords="405,137,368,192,364,188,400,140"/>
+<area shape="rect" id="node7" title=" " alt="" coords="499,98,591,126"/>
+<area shape="poly" id="edge6" title=" " alt="" coords="507,132,385,193,383,188,502,133"/>
+<area shape="rect" id="node8" title=" " alt="" coords="502,5,588,33"/>
+<area shape="poly" id="edge7" title=" " alt="" coords="547,46,547,99,543,96,543,50"/>
+<area shape="rect" id="node9" title=" " alt="" coords="615,98,667,126"/>
+<area shape="poly" id="edge8" title=" " alt="" coords="603,127,394,195,392,189,597,127"/>
+</map>

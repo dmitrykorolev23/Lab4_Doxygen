@@ -1,0 +1,7 @@
+<map id="TableApp/modTableCipher.h" name="TableApp/modTableCipher.h">
+<area shape="rect" id="Node000001" title="Объявление класса табличного шифра маршрутной перестановки." alt="" coords="73,5,252,33"/>
+<area shape="rect" id="Node000002" href="$_table_app_2main_8cpp.html" title="Основная программа с интерфейсом табличного шифра." alt="" coords="5,81,136,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,42,88,83,85,78,132,43"/>
+<area shape="rect" id="Node000003" href="$mod_table_cipher_8cpp.html" title="Реализация табличного шифра маршрутной перестановки." alt="" coords="159,81,352,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="192,40,242,81,237,81,190,45"/>
+</map>

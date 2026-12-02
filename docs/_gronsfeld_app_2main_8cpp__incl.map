@@ -1,0 +1,18 @@
+<map id="GronsfeldApp/main.cpp" name="GronsfeldApp/main.cpp">
+<area shape="rect" id="Node000001" title="Основная программа с консольным интерфейсом шифра Гронсфельда." alt="" coords="80,5,237,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,77,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,36,76,75,73,71,139,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="100,81,152,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="154,31,140,68,136,65,151,36"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="164,157,217,184"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,31,187,142,182,141,159,35"/>
+<area shape="rect" id="Node000005" href="$mod_alpha_cipher_8h.html" title="Объявление класса шифрования методом Гронсфельда." alt="" coords="228,81,355,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="183,31,258,73,253,74,182,36"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="276,108,222,150,219,145,271,110"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="240,157,287,184"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="289,108,276,144,272,140,284,111"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="311,157,390,184"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="303,107,333,145,328,144,301,112"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="414,157,471,184"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="319,107,405,150,399,150,318,112"/>
+</map>
